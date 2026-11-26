@@ -1,0 +1,20 @@
+{
+  "researcher": 2,
+  "model_tag": "llama3.1:8b",
+  "model_id": "46e0c10c039e",
+  "quantization": "Q4_K_M",
+  "ollama_version": "0.40.15",
+  "os": "Windows 11",
+  "cpu": "11th Gen Intel Core i7-11390H @ 3.40 GHz",
+  "ram_gb": 15.7,
+  "python_version": "3.12.4",
+  "ollama_py_version": "0.6.3",
+  "options": {
+    "num_ctx": 2048,
+    "num_predict": 48,
+    "seed": 42
+  },
+  "core_tag": "none yet",
+  "core_commit": "",
+  "date": "2026-11-13"
+}

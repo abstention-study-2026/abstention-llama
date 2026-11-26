@@ -3,6 +3,10 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Large dataset files
+scratch/*.json
+scratch/dev-v2.0.json
+
 # C extensions
 *.so
 
@@ -218,3 +222,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+scratch/dev-v2.0.json
