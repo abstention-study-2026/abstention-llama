@@ -57,10 +57,3 @@
 - **SQuAD 2.0 (Rajpurkar et al., 2018):** Demonstrates that unanswerable questions must be plausible and share keywords with the passage to prevent superficial keyword-absence heuristics.
 
 ---
-
-## 7. Decisions Logged for Week 2
-- [x] SQuAD 2.0 adopted as candidate dataset.
-- [x] Standard abstention keyword: `UNANSWERABLE`.
-- [x] Policy C configuration: $T = 0.7$, $\text{top-p} = 0.9$, $K = 5$ samples.
-- [x] Common log schema defined in `notes/pilot_plan_llama.md`.
-- [x] All Week 1 milestones achieved and verified.
