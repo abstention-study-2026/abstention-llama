@@ -1,5 +1,7 @@
 {
   "researcher": 2,
+  "frozen": true,
+  "freeze_tag": "llama-v1.0-freeze",
   "model_tag": "llama3.1:8b",
   "model_id": "46e0c10c039e",
   "quantization": "Q4_K_M",
@@ -14,7 +16,17 @@
     "num_predict": 48,
     "seed": 42
   },
-  "core_tag": "none yet",
-  "core_commit": "4941a5f",
+  "decoding": {
+    "policy_A": { "temperature": 0.0, "top_p": 1.0, "samples": 1 },
+    "policy_B": { "temperature": 0.0, "top_p": 1.0, "samples": 1 },
+    "policy_C": { "temperature": 0.7, "top_p": 0.9, "samples": 5 }
+  },
+  "prompt_version": "v1",
+  "prompt_hashes_sha256": {
+    "policy_A_answer_only.txt": "cd8a86c7b8f5ca31e37fe99b7f81f4fc8129437b049f06d85d4139603fb3b21d",
+    "policy_B_confidence.txt": "76ee27e0c9019274b7decf4a17d7e884ed7f0214afedafe395e37b5d57a01df4"
+  },
+  "core_tag": "v1.0-freeze",
+  "core_commit": "be5a7dd", 
   "date": "2026-12-02"
 }
